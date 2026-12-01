@@ -1,0 +1,43 @@
+schema_version: 2
+search:
+  source_priority:
+    - official_company_sites
+    - official_ats
+    - recruiters_and_headhunters
+    - professional_networks
+    - aggregators
+  freshness_days: 14
+  require_current_source: true
+  target_companies: []
+  selected_job_portals: []
+evaluation:
+  hard_exclusions: []
+  preferred_signals: []
+  unknown_is_not_match: true
+tracker:
+  backend: local_csv
+  file: tracker.csv
+  update_policy: ask
+  stable_identity: true
+communications:
+  first_contact_style: concise
+  external_action_mode: draft_only
+  external_action_mode_locked: false
+relationship_networking:
+  enabled: true
+  max_candidates_per_cycle: 3
+  initial_contact:
+    allow_job_request: false
+    allow_vacancy_request: false
+    allow_referral_request: false
+    allow_introduction_request: false
+human_path:
+  enabled: true
+  search_contacts: true
+  search_recruiter_or_poster: true
+  search_hiring_manager: true
+  require_current_source: true
+interviewer_research:
+  enabled_when_interview_confirmed: true
+  require_direct_source: true
+  separate_facts_from_hypotheses: true

@@ -1,0 +1,8 @@
+{
+  "name": "career-copilot",
+  "version": "0.17.0",
+  "description": "Private, reviewable job-search skill with draft-only defaults.",
+  "author": {
+    "name": "Career Copilot contributors"
+  }
+}

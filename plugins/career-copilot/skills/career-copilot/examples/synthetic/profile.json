@@ -1,0 +1,86 @@
+{
+  "schema_version": 5,
+  "profile": {
+    "display_name": "Demo Candidate",
+    "language": "English",
+    "target_roles": ["Technical Program Director", "IT Transformation Director"],
+    "target_seniority": ["Director"],
+    "target_industries": ["Cloud services"],
+    "strengths": [
+      "program governance",
+      "cloud transformation",
+      "executive stakeholder management",
+      "bilingual delivery"
+    ],
+    "verified_evidence": [
+      "Led a synthetic multi-country cloud transformation program",
+      "Established governance and executive reporting for a synthetic portfolio"
+    ],
+    "gaps": ["No verified product-led growth experience"],
+    "career_direction": {
+      "success_criteria": {
+        "facts": [],
+        "interpretations": [],
+        "preferences": ["Visible executive sponsorship and measurable transformation outcomes"]
+      },
+      "values": {
+        "facts": [],
+        "interpretations": [],
+        "preferences": ["Evidence-based decisions"]
+      },
+      "non_negotiables": {"facts": [], "interpretations": [], "preferences": []},
+      "tolerable_tradeoffs": {
+        "facts": [],
+        "interpretations": [],
+        "preferences": ["Some travel is acceptable for a strategic regional remit"]
+      },
+      "development_gaps": {
+        "facts": ["No verified product-led growth experience"],
+        "interpretations": [],
+        "preferences": []
+      },
+      "departure_narrative": {
+        "candidate_approved": true,
+        "facts": ["The prior role ended after a synthetic organizational restructuring."],
+        "interpretations": [],
+        "preferences": []
+      }
+    }
+  },
+  "constraints": {
+    "countries": ["Mexico"],
+    "locations": [],
+    "work_modes": ["Remote", "Hybrid"],
+    "employment_types": ["Full-time"],
+    "job_eligibility": {
+      "work_authorization": ["Mexico"],
+      "travel": "up to 25 percent"
+    },
+    "accommodations": [],
+    "excluded_roles": ["Chief Information Security Officer"],
+    "excluded_industries": []
+  },
+  "compensation": {
+    "enabled": false,
+    "policies": [],
+    "below_floor_terminal_status": "withdrawn",
+    "below_floor_reason": "budget_below_floor"
+  },
+  "permissions": {
+    "tracker_updates": "allow",
+    "draft_messages": "allow",
+    "external_action_mode": "draft_only",
+    "external_action_mode_locked": true
+  },
+  "documents": {
+    "has_cv": false,
+    "primary_cv": "",
+    "alternate_cvs": [],
+    "cv_import_status": "not_applicable"
+  },
+  "integrations": {
+    "google_sheets": {"enabled": false},
+    "gmail": {"enabled": false},
+    "obsidian": {"enabled": false}
+  }
+}

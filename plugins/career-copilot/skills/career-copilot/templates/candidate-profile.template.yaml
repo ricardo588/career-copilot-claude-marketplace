@@ -1,0 +1,59 @@
+schema_version: 5
+profile:
+  display_name: ""
+  language: auto
+  target_roles: []
+  target_seniority: []
+  target_industries: []
+  strengths: []
+  verified_evidence: []
+  gaps: []
+  career_direction:
+    success_criteria: {facts: [], interpretations: [], preferences: []}
+    values: {facts: [], interpretations: [], preferences: []}
+    non_negotiables: {facts: [], interpretations: [], preferences: []}
+    tolerable_tradeoffs: {facts: [], interpretations: [], preferences: []}
+    development_gaps: {facts: [], interpretations: [], preferences: []}
+    departure_narrative:
+      candidate_approved: false
+      facts: []
+      interpretations: []
+      preferences: []
+constraints:
+  countries: []
+  locations: []
+  work_modes: []
+  employment_types: []
+  job_eligibility:
+    work_authorization: []
+    travel: ""
+  accommodations: []
+  excluded_roles: []
+  excluded_industries: []
+compensation:
+  enabled: false
+  policies: []
+  below_floor_terminal_status: withdrawn
+  below_floor_reason: budget_below_floor
+permissions:
+  tracker_updates: ask
+  draft_messages: allow
+  external_action_mode: draft_only
+  external_action_mode_locked: false
+documents:
+  has_cv: null
+  primary_cv: ""
+  alternate_cvs: []
+  cv_import_status: not_started
+integrations:
+  google_sheets:
+    enabled: false
+    spreadsheet_id_env: CAREER_COPILOT_SHEET_ID
+    range: "Applications!A:U"
+  gmail:
+    enabled: false
+    user_id: me
+  obsidian:
+    enabled: false
+    vault_env: OBSIDIAN_VAULT_PATH
+    folder: CareerCopilot

@@ -1,0 +1,14 @@
+{
+  "name": "ricardo-career-copilot",
+  "description": "Public, reviewable Career Copilot skill-only marketplace.",
+  "owner": {
+    "name": "Career Copilot contributors"
+  },
+  "plugins": [
+    {
+      "name": "career-copilot",
+      "source": "./plugins/career-copilot",
+      "description": "Private, reviewable job-search skill with draft-only defaults."
+    }
+  ]
+}
