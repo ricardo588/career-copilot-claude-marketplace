@@ -1,17 +1,17 @@
-# Career Copilot — Claude Code marketplace
+# Career Copilot — Claude Code marketplace artifact
 
-This is the public, skill-only Claude Code marketplace artifact for [Career Copilot](https://github.com/ricardo588/career-copilot).
+This public repository is a generated, skill-only Claude Code marketplace artifact for [Career Copilot](https://github.com/ricardo588/career-copilot). The canonical implementation remains the upstream [`skills/career-copilot/`](https://github.com/ricardo588/career-copilot/tree/v0.19.0/skills/career-copilot) core; see [`SOURCE.json`](SOURCE.json) for the immutable tag and commit used here.
 
-## Install
+## Add and install from this repository
 
-Requires Claude Code `2.1.275+`.
+The verified local lifecycle used Claude Code `2.1.326`. From Claude Code, add this repository as a marketplace and install the plugin:
 
 ```bash
 claude plugin marketplace add ricardo588/career-copilot-claude-marketplace
 claude plugin install career-copilot@ricardo-career-copilot --scope user
 ```
 
-Start a new Claude Code session after installation. To inspect or remove it:
+Start a new Claude Code session after installation. Inspect or remove only the installed plugin copy with:
 
 ```bash
 claude plugin details career-copilot@ricardo-career-copilot
@@ -22,16 +22,16 @@ claude plugin marketplace remove ricardo-career-copilot --scope user
 
 ## Safety and privacy
 
-- This package contains exactly one skill and no hooks, MCP servers, LSP servers, runtime service, cron job, credential, provider configuration, or telemetry.
-- Career Copilot starts in `draft_only`: it does not send messages, apply, contact people, publish, mutate a real pipeline, or make network calls by default.
-- Candidate workspaces must be explicitly supplied by the user and remain private, outside this repository and every Git repository.
-- Review `plugins/career-copilot/SKILL.md` and the upstream privacy documentation before use.
+- This package contains one skill and declares no hooks, MCP servers, LSP servers, tools, service, cron job, credentials, provider configuration, telemetry or runtime.
+- Career Copilot starts in `draft_only`: it does not send messages, apply, contact people, publish, mutate a real pipeline or make network calls by default.
+- Candidate workspaces must be explicitly supplied by the user and remain private, outside this artifact and every Git repository.
+- Review [`plugins/career-copilot/skills/career-copilot/SKILL.md`](plugins/career-copilot/skills/career-copilot/SKILL.md) and the upstream privacy documentation before use.
 
-## Provenance and updates
+## Evidence boundary
 
-`SOURCE.json` records the immutable upstream source release and commit used for this artifact. The canonical source of truth remains [`skills/career-copilot/`](https://github.com/ricardo588/career-copilot/tree/v0.19.0/skills/career-copilot) in the upstream repository. This marketplace repository is a generated, reviewable distribution artifact; it does not introduce a second workflow implementation.
+The generated package has passed Claude plugin validation and a disposable local lifecycle: validate, add marketplace, install, discover, run a synthetic operation from the installed core, disable, uninstall, remove the marketplace, and preserve an external synthetic private workspace.
 
-Updates are published only from a tagged, validated upstream Career Copilot release.
+This repository is **not** evidence of admission, searchability, official listing or hosted installation in any Anthropic directory. Any submission or directory review is a separate external process and must be verified independently.
 
 ## License
 
