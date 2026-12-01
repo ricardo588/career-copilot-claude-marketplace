@@ -29,7 +29,7 @@ claude plugin marketplace remove ricardo-career-copilot --scope user
 
 ## Provenance and updates
 
-`SOURCE.json` records the immutable upstream source release and commit used for this artifact. The canonical source of truth remains [`skills/career-copilot/`](https://github.com/ricardo588/career-copilot/tree/v0.17.0/skills/career-copilot) in the upstream repository. This marketplace repository is a generated, reviewable distribution artifact; it does not introduce a second workflow implementation.
+`SOURCE.json` records the immutable upstream source release and commit used for this artifact. The canonical source of truth remains [`skills/career-copilot/`](https://github.com/ricardo588/career-copilot/tree/v0.19.0/skills/career-copilot) in the upstream repository. This marketplace repository is a generated, reviewable distribution artifact; it does not introduce a second workflow implementation.
 
 Updates are published only from a tagged, validated upstream Career Copilot release.
 
