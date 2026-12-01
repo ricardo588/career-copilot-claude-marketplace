@@ -1,6 +1,6 @@
 # Career Copilot — Claude Code marketplace artifact
 
-This public repository is a generated, skill-only Claude Code marketplace artifact for [Career Copilot](https://github.com/ricardo588/career-copilot). The canonical implementation remains the upstream [`skills/career-copilot/`](https://github.com/ricardo588/career-copilot/tree/v0.19.0/skills/career-copilot) core; see [`SOURCE.json`](SOURCE.json) for the immutable tag and commit used here.
+This public repository is a generated, skill-only Claude Code marketplace artifact for [Career Copilot](https://github.com/ricardo588/career-copilot). The canonical implementation remains the upstream [`skills/career-copilot/`](https://github.com/ricardo588/career-copilot/tree/v0.19.1/skills/career-copilot) core; see [`SOURCE.json`](SOURCE.json) for the immutable tag and commit used here.
 
 ## Add and install from this repository
 
