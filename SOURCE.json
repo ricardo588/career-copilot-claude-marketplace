@@ -1,9 +1,9 @@
 {
   "upstream_repository": "https://github.com/ricardo588/career-copilot",
-  "upstream_release": "v0.19.1",
-  "upstream_commit": "ceb57c9ef5760aa8078930e5c4ed5a3fe92b5c54",
+  "upstream_release": "v0.24.0",
+  "upstream_commit": "e6b51730defc38c6038749ee14954812631a19cd",
   "canonical_core": "skills/career-copilot/",
   "generated_with": "scripts/build_claude_marketplace.py",
-  "core_file_count": 73,
+  "core_file_count": 108,
   "distribution": "Claude Code skill-only marketplace artifact"
 }

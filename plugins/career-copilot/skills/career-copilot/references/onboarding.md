@@ -24,7 +24,7 @@ Ask one phase at a time and allow the user to skip optional fields. The first qu
 3. **Goals and evidence** — ask only for required items the CV did not establish or the user rejected.
 4. **Constraints** — at least one user-confirmed eligible country or location; optional work modes, employment types, structured `job_eligibility`, accommodations and exclusions. These are candidate declarations, not demographic inferences or fit evidence.
 5. **Preferences** — industries, source priority and vacancy freshness.
-6. **Search strategy** — ask for optional target-company names and then show portal suggestions based on the declared role family, seniority, industries, eligible geography, work mode and employment type. Suggestions are transparent coverage heuristics, not a claim of current market performance or a directive; the candidate selects, adds or leaves portals blank. Each result includes a dated catalog version, evidence URL and narrow evidence scope; see `portal-catalog.md` (or `portal-catalog.es.md`). Keep targets and selected portal IDs only in the private rules file.
+6. **Search strategy** — ask for optional target-company names and then run [Radar source discovery](onboarding-radar-sources.md) using declared roles, geography and preferences. With permission and a public-search tool, find candidate career sources, verify supported ATS feeds and keep general portals as manual sources. Without the tool or permission, rely on dated [catalog coverage](portal-catalog.md) and supplied links. The candidate can skip discovery or choose which entries go into private `radar-sources.json`; no timer starts. Legacy target-company names and selected portal IDs remain supported in the separate private rules file and do not by themselves activate Radar adapters.
 7. **Career direction** — optional success criteria, values, non-negotiables, tolerable tradeoffs, development gaps and a candidate-approved departure narrative. Keep facts, interpretations and preferences separate; blank stays unknown and does not filter roles.
 8. **Compensation** — optional and disabled unless the user wants it considered.
 9. **Permissions** — tracker update policy and external-action mode. `draft_only` is the default; `confirm_each_external` requires explicit opt-in.
@@ -56,6 +56,22 @@ python3 scripts/onboarding.py --workspace <WORKSPACE> status
 ```
 
 Report progress and the next phase without echoing private answers unless requested.
+
+If the candidate has no CV to import, offer the [editable blank template](cv-first-onboarding.md#start-with-a-blank-base-cv). It can be used independently, before configuring a workspace or sharing any private information.
+
+## Read-only readiness checklist
+
+From the installed skill directory, run:
+
+```bash
+python3 -B scripts/onboarding.py --workspace "$WORKSPACE" readiness --lang en
+```
+
+Use `--lang es` for Spanish. `python3 -B scripts/readiness.py --lang en` can also run before a workspace is selected. Unlike `status`, the checklist does not initialize missing directories or migrate old checkpoints. It prints JSON to stdout; no report is saved. Each item says **Ready**, **Missing**, **Unverified**, or **Not applicable** and gives a short reason. The report recommends one next step; `--goal vacancy` and `--goal interview` keep the direct route available without requiring a complete setup or a story bank.
+
+- **CV and stories:** the command checks a registered CV's local file metadata without opening the CV. Imported fields or a file's presence do not establish that the CV was reviewed. Use `--confirm-reviewed-cv` only after the candidate confirms the current file for this run; it writes nothing. A CV outside the workspace is left unverified. If the next step is the CV and the file is not known to be available, `next_step.template` points to the blank Markdown file for the selected language, relative to the skill directory. The command does not copy it or register a file. The story bank is read locally to produce counts only; drafts, unconfirmed entries and restricted stories are not counted as reusable.
+- **Workspace and integrations:** local destinations are `notes/` and `applications/` under the explicit workspace. Only the local CSV header is checked, not its rows. For selected integrations, the checklist reports local configuration, not working access. For a configured Obsidian destination it identifies the configuration key, not the private path value. It does not open vaults, read environment-supplied credentials or call external services. A hand-written YAML profile may require the same optional PyYAML reader as the main pipeline; if unavailable or the file is unsafe or invalid, those checks stay unverified. Onboarding's JSON-compatible YAML needs no extra dependency.
+- **Host evidence:** the command does not inspect profiles, registries or runtime state in other hosts. Use `--host` and `--skill-installed`, `--skill-enabled`, `--skill-available` (or matching `--plugin-*` flags) only for explicitly observed evidence. Values are `yes` or `no`; omission means unknown. `--skill-version` and `--plugin-version` accept an observed numeric version. If a route genuinely needs no plugin, mark it with `--plugin-not-applicable` instead of reporting a missing dependency.
 
 ## Required completion fields
 

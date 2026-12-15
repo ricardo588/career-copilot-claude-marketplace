@@ -1,6 +1,6 @@
 # Career Copilot — Claude Code marketplace artifact
 
-This public repository is a generated, skill-only Claude Code marketplace artifact for [Career Copilot](https://github.com/ricardo588/career-copilot). The canonical implementation remains the upstream [`skills/career-copilot/`](https://github.com/ricardo588/career-copilot/tree/v0.19.1/skills/career-copilot) core; see [`SOURCE.json`](SOURCE.json) for the immutable tag and commit used here.
+This public repository is a generated, skill-only Claude Code marketplace artifact for [Career Copilot](https://github.com/ricardo588/career-copilot). Artifact `v1.0.3` carries the upstream [`v0.24.0` skill](https://github.com/ricardo588/career-copilot/tree/v0.24.0/skills/career-copilot); see [`SOURCE.json`](SOURCE.json) for the exact source tag and commit.
 
 ## Add and install from this repository
 
@@ -10,6 +10,8 @@ The verified local lifecycle used Claude Code `2.1.326`. From Claude Code, add t
 claude plugin marketplace add ricardo588/career-copilot-claude-marketplace
 claude plugin install career-copilot@ricardo-career-copilot --scope user
 ```
+
+For an existing installation, run `claude plugin marketplace update ricardo-career-copilot` and then `claude plugin update career-copilot@ricardo-career-copilot --scope user`. Check that the installed plugin version is `0.24.0`.
 
 Start a new Claude Code session after installation. Inspect or remove only the installed plugin copy with:
 
@@ -26,6 +28,7 @@ claude plugin marketplace remove ricardo-career-copilot --scope user
 - Career Copilot starts in `draft_only`: it does not send messages, apply, contact people, publish, mutate a real pipeline or make network calls by default.
 - Candidate workspaces must be explicitly supplied by the user and remain private, outside this artifact and every Git repository.
 - Review [`plugins/career-copilot/skills/career-copilot/SKILL.md`](plugins/career-copilot/skills/career-copilot/SKILL.md) and the upstream privacy documentation before use.
+- The Job Radar is opt-in. [Back up your private workspace before its first approved write](https://github.com/ricardo588/career-copilot/blob/v0.24.0/docs/ROADMAP-0.24.0.md#upgrading-and-going-back). That write adds a tracker column that the preceding release does not understand; keep the migrated workspace separate if restoring an older backup.
 
 ## Evidence boundary
 
